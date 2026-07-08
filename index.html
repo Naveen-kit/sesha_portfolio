@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="R. C. Sri Sesha — Computer Science student, tech enthusiast, and aspiring software engineer. Python, C, DSA.">
+<title>Sri Sesha — Developer Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Custom Cursor -->
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<!-- Loader -->
+<div id="loader">
+  <div class="loader-text">INITIALIZING PORTFOLIO</div>
+  <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
+  <div class="loader-num" id="loader-num">0%</div>
+</div>
+
+<!-- Background Effects -->
+<div class="aurora aurora-1"></div>
+<div class="aurora aurora-2"></div>
+<div class="aurora aurora-3"></div>
+<div class="grid-overlay"></div>
+<canvas id="bg-canvas"></canvas>
+
+<!-- Navigation -->
+<nav id="nav">
+  <a href="#hero" class="nav-logo">SRI.</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta">Let's Talk</a>
+  <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+    <div class="hamburger-bloom" id="hamburger-bloom"></div>
+  </button>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobile-menu">
+  <div class="mobile-menu-inner">
+    <a href="#about" class="mobile-link">
+      <span class="mobile-link-num">01</span>
+      <span class="mobile-link-text">About</span>
+      <span class="mobile-link-sub">Who I Am</span>
+      <span class="mobile-link-arrow">→</span>
+    </a>
+    <a href="#skills" class="mobile-link">
+      <span class="mobile-link-num">02</span>
+      <span class="mobile-link-text">Skills</span>
+      <span class="mobile-link-sub">What I Know</span>
+      <span class="mobile-link-arrow">→</span>
+    </a>
+    <a href="#projects" class="mobile-link">
+      <span class="mobile-link-num">03</span>
+      <span class="mobile-link-text">Projects</span>
+      <span class="mobile-link-sub">What I've Built</span>
+      <span class="mobile-link-arrow">→</span>
+    </a>
+    <a href="#contact" class="mobile-link">
+      <span class="mobile-link-num">04</span>
+      <span class="mobile-link-text">Contact</span>
+      <span class="mobile-link-sub">Let's Connect</span>
+      <span class="mobile-link-arrow">→</span>
+    </a>
+  </div>
+  <div class="mobile-menu-bottom-glow"></div>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="hero-tag">Available for Internships</div>
+      <h1 class="hero-name">Sri Sesha</h1>
+      <div class="hero-title">Tech Enthusiast & Problem Solver</div>
+      <div class="hero-typing" id="typing-el"></div>
+      <p class="hero-desc">
+        Motivated <strong>Computer Science</strong> student with a passion for building efficient solutions using
+        <strong>Python</strong> and <strong>C</strong>. Driven by curiosity and a relentless desire to solve complex problems.
+      </p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-secondary">Contact Me</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="hero-card-inner" id="tilt-card">
+        <div class="hero-avatar">
+          <img src="sesha-avatar.webp" alt="R. C. Sri Sesha">
+        </div>
+        <div class="card-name">R. C. Sri Sesha</div>
+        <div class="card-role">// CS Engineering Student</div>
+        <div class="card-stats">
+          <div class="card-stat">
+            <div class="stat-val">8.01</div>
+            <div class="stat-label">CGPA</div>
+          </div>
+          <div class="card-stat">
+            <div class="stat-val">4+</div>
+            <div class="stat-label">Projects</div>
+          </div>
+          <div class="card-stat">
+            <div class="stat-val">DSA</div>
+            <div class="stat-label">Focus</div>
+          </div>
+          <div class="card-stat">
+            <div class="stat-val">2+</div>
+            <div class="stat-label">Languages</div>
+          </div>
+        </div>
+        <div class="card-badge">Open to Work</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    SCROLL
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-wrap">
+    <div class="section-header reveal">
+      <div class="section-eyebrow">Who I Am</div>
+      <h2 class="section-title gradient-text">About Me</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-visual">
+        <div class="about-card reveal reveal-delay-1">
+          <div class="about-card-icon">🐍</div>
+          <div class="about-card-title">Python Developer</div>
+          <div class="about-card-text">Building scripts, automation tools, and data-driven applications with clean Pythonic code.</div>
+        </div>
+        <div class="about-card reveal reveal-delay-2">
+          <div class="about-card-icon">⚙️</div>
+          <div class="about-card-title">C Programmer</div>
+          <div class="about-card-text">Systems-level programming with strong memory management and performance optimization.</div>
+        </div>
+        <div class="about-card reveal reveal-delay-3">
+          <div class="about-card-icon">🧠</div>
+          <div class="about-card-title">Problem Solver</div>
+          <div class="about-card-text">Analytical thinking and logical approach to breaking down complex algorithmic challenges.</div>
+        </div>
+        <div class="about-card reveal reveal-delay-4">
+          <div class="about-card-icon">🚀</div>
+          <div class="about-card-title">Self-Learner</div>
+          <div class="about-card-text">Consistently exploring new technologies, frameworks, and concepts independently.</div>
+        </div>
+      </div>
+      <div class="about-content reveal">
+        <p class="about-bio">
+          I'm a <strong>Computer Science and Engineering</strong> student at St. Xavier's Catholic College
+          of Engineering, Nagercoil, maintaining a <strong>CGPA of 8.01</strong>. I thrive on
+          building things that work — and understanding <strong>why</strong> they work.
+        </p>
+        <p class="about-bio">
+          My core focus lies at the intersection of <strong>Data Structures, Algorithms, and
+          systems programming</strong>. I believe in writing clean, efficient code and continuously
+          pushing my boundaries as a developer.
+        </p>
+        <div class="about-tags">
+          <span class="about-tag">Python</span>
+          <span class="about-tag">C</span>
+          <span class="about-tag">Data Structures</span>
+          <span class="about-tag">Algorithms</span>
+          <span class="about-tag">Problem Solving</span>
+          <span class="about-tag">Analytical Thinking</span>
+        </div>
+        <div class="edu-card">
+          <div class="edu-school">St. Xavier's Catholic College of Engineering</div>
+          <div class="edu-degree">B.E. Computer Science &amp; Engineering</div>
+          <div class="edu-meta">
+            <span>2024–2028</span>
+            <span>CGPA: 8.01</span>
+            <span>Nagercoil</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-wrap">
+    <div class="section-header reveal">
+      <div class="section-eyebrow">What I Know</div>
+      <h2 class="section-title gradient-text">Skills &amp; Strengths</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-group reveal reveal-delay-1">
+        <div class="skill-group-title">Programming Languages</div>
+        <div class="skill-item">
+          <div class="skill-row"><div class="skill-name"><span class="skill-dot"></span>Python</div><div class="skill-pct">80%</div></div>
+          <div class="skill-bar"><div class="skill-fill" data-w="80"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-row"><div class="skill-name"><span class="skill-dot"></span>C</div><div class="skill-pct">70%</div></div>
+          <div class="skill-bar"><div class="skill-fill" data-w="70"></div></div>
+        </div>
+      </div>
+      <div class="skill-group reveal reveal-delay-2">
+        <div class="skill-group-title">Core Concepts</div>
+        <div class="skill-item">
+          <div class="skill-row"><div class="skill-name"><span class="skill-dot"></span>Data Structures</div><div class="skill-pct">75%</div></div>
+          <div class="skill-bar"><div class="skill-fill" data-w="75"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-row"><div class="skill-name"><span class="skill-dot"></span>Problem Solving</div><div class="skill-pct">85%</div></div>
+          <div class="skill-bar"><div class="skill-fill" data-w="85"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-row"><div class="skill-name"><span class="skill-dot"></span>Algorithms</div><div class="skill-pct">70%</div></div>
+          <div class="skill-bar"><div class="skill-fill" data-w="70"></div></div>
+        </div>
+      </div>
+      <div class="skill-group reveal reveal-delay-3">
+        <div class="skill-group-title">Strengths</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Analytical Thinking</span>
+          <span class="skill-tag">Logical Reasoning</span>
+          <span class="skill-tag">Self-Motivated</span>
+          <span class="skill-tag">Communication</span>
+          <span class="skill-tag">Typing Proficiency</span>
+          <span class="skill-tag">Consistent Practice</span>
+        </div>
+      </div>
+      <!-- Terminal -->
+      <div class="terminal-card reveal reveal-delay-4">
+        <div class="terminal-bar">
+          <div class="term-dot"></div><div class="term-dot"></div><div class="term-dot"></div>
+          <span style="font-family:var(--font-mono);font-size:11px;color:var(--text3);margin-left:8px">sri@dev ~ bash</span>
+        </div>
+        <div class="terminal-body" id="terminal-body"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-wrap">
+    <div class="section-header reveal">
+      <div class="section-eyebrow">What I've Built</div>
+      <h2 class="section-title gradient-text">Projects</h2>
+    </div>
+    <div class="projects-grid">
+      <div class="project-card reveal reveal-delay-1">
+        <div class="project-preview">
+          <div class="project-preview-bg" style="background:linear-gradient(135deg,#0d1b2a,#1a3a5c,#0d2b3f)"></div>
+          <div class="project-emoji">📊</div>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">CryptoTrack Dashboard</h3>
+          <p class="project-desc">A real-time cryptocurrency tracking dashboard with live price updates, portfolio management, and interactive charts with historical data analysis.</p>
+          <div class="project-techs">
+            <span class="project-tech">Python</span>
+            <span class="project-tech">Flask</span>
+            <span class="project-tech">REST API</span>
+            <span class="project-tech">Charts</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="project-link primary">View Demo</a>
+            <a href="#" class="project-link secondary">GitHub</a>
+          </div>
+        </div>
+      </div>
+      <div class="project-card reveal reveal-delay-2">
+        <div class="project-preview">
+          <div class="project-preview-bg" style="background:linear-gradient(135deg,#0a1628,#00d4ff22,#0a1628)"></div>
+          <div class="project-emoji">🔀</div>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">SmartSort Visualizer</h3>
+          <p class="project-desc">An interactive sorting algorithm visualizer animating Bubble, Merge, Quick, and Insertion sort in real-time with complexity analysis.</p>
+          <div class="project-techs">
+            <span class="project-tech">C</span>
+            <span class="project-tech">SDL2</span>
+            <span class="project-tech">Algorithms</span>
+            <span class="project-tech">Graphics</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="project-link primary">View Demo</a>
+            <a href="#" class="project-link secondary">GitHub</a>
+          </div>
+        </div>
+      </div>
+      <div class="project-card reveal reveal-delay-3">
+        <div class="project-preview">
+          <div class="project-preview-bg" style="background:linear-gradient(135deg,#0d0d2b,#7c3aed33,#0d0d2b)"></div>
+          <div class="project-emoji">✅</div>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">TaskFlow CLI</h3>
+          <p class="project-desc">A powerful command-line task manager with priority levels, due dates, category filtering, persistent SQLite storage, and colorful output.</p>
+          <div class="project-techs">
+            <span class="project-tech">Python</span>
+            <span class="project-tech">Click</span>
+            <span class="project-tech">SQLite</span>
+            <span class="project-tech">CLI</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="project-link primary">View Project</a>
+            <a href="#" class="project-link secondary">GitHub</a>
+          </div>
+        </div>
+      </div>
+      <div class="project-card reveal reveal-delay-4">
+        <div class="project-preview">
+          <div class="project-preview-bg" style="background:linear-gradient(135deg,#1a0a2e,#00ffa333,#1a0a2e)"></div>
+          <div class="project-emoji">🛡️</div>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">NetScan Analyzer</h3>
+          <p class="project-desc">A network vulnerability scanner and topology mapper that identifies open ports and generates detailed security audit reports.</p>
+          <div class="project-techs">
+            <span class="project-tech">Python</span>
+            <span class="project-tech">Scapy</span>
+            <span class="project-tech">Networking</span>
+            <span class="project-tech">Security</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="project-link primary">View Project</a>
+            <a href="#" class="project-link secondary">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-wrap">
+    <div class="section-header reveal">
+      <div class="section-eyebrow">Let's Connect</div>
+      <h2 class="section-title gradient-text">Get In Touch</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <p class="contact-tagline">
+          I'm currently looking for internship opportunities and would love to connect! Whether you have
+          a project idea, a question, or just want to say hi — my inbox is always open.
+        </p>
+        <div class="contact-items">
+          <a href="tel:+919342459920" class="contact-item">
+            <div class="contact-item-icon">📞</div>
+            <div><div class="contact-item-label">Phone</div><div class="contact-item-value">+91 93424 59920</div></div>
+          </a>
+          <a href="mailto:seshasrisesharc05@gmail.com" class="contact-item">
+            <div class="contact-item-icon">✉️</div>
+            <div><div class="contact-item-label">Email</div><div class="contact-item-value">seshasrisesharc05@gmail.com</div></div>
+          </a>
+          <div class="contact-item" style="cursor:default">
+            <div class="contact-item-icon">📍</div>
+            <div><div class="contact-item-label">Location</div><div class="contact-item-value">Kanyakumari, Tamil Nadu, India</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form reveal reveal-delay-2">
+        <div class="form-field">
+          <input type="text" id="fname" placeholder=" ">
+          <label for="fname">Your Name</label>
+        </div>
+        <div class="form-field">
+          <input type="email" id="femail" placeholder=" ">
+          <label for="femail">Email Address</label>
+        </div>
+        <div class="form-field">
+          <textarea id="fmsg" placeholder=" "></textarea>
+          <label for="fmsg">Your Message</label>
+        </div>
+        <button class="btn-send" id="send-btn">Send Message →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AUDIO PLAYER -->
+<audio id="bg-music" src="luffy fierce attack.mp3" loop></audio>
+<button id="music-toggle" class="music-toggle" aria-label="Toggle Music">🎵</button>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Sri Sesha</div>
+  <div class="footer-copy">© 2026 · Built with passion &amp; code</div>
+  <div class="footer-socials">
+    <a href="mailto:seshasrisesharc05@gmail.com" class="footer-social" title="Email">✉️</a>
+    <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="footer-social" title="GitHub">💻</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
